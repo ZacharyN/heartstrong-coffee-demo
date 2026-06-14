@@ -1,0 +1,40 @@
+/* Heartstrong Coffee demo — small custom CSS Tailwind utilities can't express.
+   Most styling is Tailwind (Play CDN). This file is intentionally tiny. */
+
+/* FOUC guard: hide the page until Tailwind's CDN has applied and app.js marks
+   the document ready. Cleared by app.js adding `.tw-ready` to <html>. */
+html:not(.tw-ready) body {
+  visibility: hidden;
+}
+
+/* Toast slide-in animation */
+@keyframes hc-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hc-toast {
+  animation: hc-toast-in 0.25s ease-out;
+}
+
+/* Gentle rise for confirmation panels swapped in after submit */
+@keyframes hc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hc-rise {
+  animation: hc-rise 0.3s ease-out;
+}

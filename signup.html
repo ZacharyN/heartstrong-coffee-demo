@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up · Heartstrong Coffee</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: "#f7f1e8",
+              coffee: {
+                50: "#faf6f1",
+                100: "#f3e9dd",
+                200: "#e6d2bb",
+                300: "#d4b48d",
+                400: "#bf8f5e",
+                500: "#a66b3b",
+                600: "#8a5530",
+                700: "#6f4326",
+                800: "#583624",
+                900: "#3b2417",
+              },
+              espresso: "#2e1d12",
+            },
+            fontFamily: { sans: ["Inter", "system-ui", "sans-serif"] },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+
+  <body class="min-h-screen bg-cream text-espresso font-sans flex flex-col">
+    <!-- Top nav -->
+    <header
+      class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-coffee-100"
+    >
+      <nav
+        class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between"
+      >
+        <a href="index.html" class="flex items-center gap-2.5">
+          <span class="text-coffee-600">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-7 w-7"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 11h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4v-4z" />
+              <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H16" />
+              <path
+                d="M9.5 7c1-.8.5-1.8 0-2.5M12.5 7c1-.8.5-1.8 0-2.5"
+                class="text-coffee-400"
+                stroke="currentColor"
+              />
+            </svg>
+          </span>
+          <span class="font-extrabold tracking-tight text-espresso text-lg">
+            Heartstrong Coffee
+          </span>
+        </a>
+        <div class="hidden sm:flex items-center gap-1 text-sm font-medium">
+          <a
+            href="signup.html"
+            class="px-3 py-2 rounded-lg text-coffee-600 bg-coffee-50"
+            >Sign up</a
+          >
+          <a
+            href="login.html"
+            class="px-3 py-2 rounded-lg text-coffee-700 hover:bg-coffee-50"
+            >Log in</a
+          >
+          <a
+            href="profile.html"
+            class="px-3 py-2 rounded-lg text-coffee-700 hover:bg-coffee-50"
+            >Profile</a
+          >
+          <a
+            href="order.html"
+            class="px-3 py-2 rounded-lg text-coffee-700 hover:bg-coffee-50"
+            >Order</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- Content -->
+    <main class="flex-1 px-5 pb-16">
+      <div
+        data-card
+        class="max-w-md mx-auto mt-12 bg-white rounded-2xl shadow-xl shadow-coffee-900/5 border border-coffee-100 p-8"
+      >
+        <div class="mb-6">
+          <h1 class="text-2xl font-bold tracking-tight">Create your account</h1>
+          <p class="text-sm text-coffee-500 mt-1">
+            Join the Heartstrong Coffee club and start earning beans.
+          </p>
+        </div>
+
+        <form
+          data-demo
+          data-match-passwords="true"
+          data-redirect="login.html"
+          data-toast="Account created — please sign in"
+          name="signup"
+          id="signup-form"
+          action="#"
+          method="post"
+          class="space-y-4"
+          novalidate
+        >
+          <div
+            data-error
+            class="hidden rounded-lg bg-red-50 border border-red-200 text-red-700 text-sm px-3 py-2"
+          ></div>
+
+          <div>
+            <label for="email" class="block text-sm font-medium text-coffee-700 mb-1"
+              >Email</label
+            >
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+              placeholder="you@example.com"
+              class="w-full rounded-lg border border-coffee-200 bg-white px-3 py-2.5 text-espresso placeholder-coffee-300 focus:border-coffee-500 focus:ring-2 focus:ring-coffee-500/30 outline-none transition"
+            />
+          </div>
+
+          <div>
+            <label
+              for="password"
+              class="block text-sm font-medium text-coffee-700 mb-1"
+              >Password</label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              autocomplete="new-password"
+              required
+              placeholder="Create a password"
+              class="w-full rounded-lg border border-coffee-200 bg-white px-3 py-2.5 text-espresso placeholder-coffee-300 focus:border-coffee-500 focus:ring-2 focus:ring-coffee-500/30 outline-none transition"
+            />
+          </div>
+
+          <div>
+            <label
+              for="password-confirm"
+              class="block text-sm font-medium text-coffee-700 mb-1"
+              >Confirm password</label
+            >
+            <input
+              type="password"
+              id="password-confirm"
+              name="password-confirm"
+              autocomplete="new-password"
+              data-confirm-password
+              required
+              placeholder="Re-enter your password"
+              class="w-full rounded-lg border border-coffee-200 bg-white px-3 py-2.5 text-espresso placeholder-coffee-300 focus:border-coffee-500 focus:ring-2 focus:ring-coffee-500/30 outline-none transition"
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="w-full rounded-lg bg-coffee-600 hover:bg-coffee-700 text-white font-semibold py-2.5 transition shadow-sm"
+          >
+            Create account
+          </button>
+        </form>
+
+        <p class="text-sm text-coffee-500 text-center mt-6">
+          Already have an account?
+          <a href="login.html" class="text-coffee-600 font-medium hover:underline"
+            >Log in</a
+          >
+        </p>
+      </div>
+    </main>
+
+    <footer class="text-center text-coffee-400 text-sm py-6">
+      © 2026 Heartstrong Coffee · Demo environment
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>

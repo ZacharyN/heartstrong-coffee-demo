@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heartstrong Coffee · Customer Portal</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: "#f7f1e8",
+              coffee: {
+                50: "#faf6f1",
+                100: "#f3e9dd",
+                200: "#e6d2bb",
+                300: "#d4b48d",
+                400: "#bf8f5e",
+                500: "#a66b3b",
+                600: "#8a5530",
+                700: "#6f4326",
+                800: "#583624",
+                900: "#3b2417",
+              },
+              espresso: "#2e1d12",
+            },
+            fontFamily: { sans: ["Inter", "system-ui", "sans-serif"] },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+
+  <body class="min-h-screen bg-cream text-espresso font-sans flex flex-col">
+    <!-- Top nav -->
+    <header
+      class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-coffee-100"
+    >
+      <nav class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <span class="text-coffee-600">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-7 w-7"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 11h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4v-4z" />
+              <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H16" />
+              <path
+                d="M9.5 7c1-.8.5-1.8 0-2.5M12.5 7c1-.8.5-1.8 0-2.5"
+                class="text-coffee-400"
+                stroke="currentColor"
+              />
+            </svg>
+          </span>
+          <span class="font-extrabold tracking-tight text-espresso text-lg">
+            Heartstrong Coffee
+          </span>
+        </a>
+        <div class="hidden sm:flex items-center gap-1 text-sm font-medium">
+          <a href="signup.html" class="px-3 py-2 rounded-lg text-coffee-700 hover:bg-coffee-50">Sign up</a>
+          <a href="login.html" class="px-3 py-2 rounded-lg text-coffee-700 hover:bg-coffee-50">Log in</a>
+          <a href="profile.html" class="px-3 py-2 rounded-lg text-coffee-700 hover:bg-coffee-50">Profile</a>
+          <a href="order.html" class="px-3 py-2 rounded-lg text-coffee-700 hover:bg-coffee-50">Order</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main class="flex-1">
+      <section class="max-w-5xl mx-auto px-5 pt-16 pb-12 sm:pt-24">
+        <div class="max-w-2xl">
+          <span
+            class="inline-flex items-center gap-1.5 rounded-full bg-coffee-100 text-coffee-700 text-xs font-semibold px-3 py-1"
+          >
+            ☕ Customer Portal
+          </span>
+          <h1
+            class="mt-5 text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight"
+          >
+            Your Heartstrong Coffee account, all in one place.
+          </h1>
+          <p class="mt-4 text-lg text-coffee-600">
+            Manage your subscription, update your details, and reorder your
+            favorite roast in seconds.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a
+              href="signup.html"
+              class="rounded-lg bg-coffee-600 hover:bg-coffee-700 text-white font-semibold px-6 py-3 transition shadow-sm"
+              >Create account</a
+            >
+            <a
+              href="login.html"
+              class="rounded-lg bg-white border border-coffee-200 hover:border-coffee-300 text-coffee-700 font-semibold px-6 py-3 transition"
+              >Sign in</a
+            >
+          </div>
+        </div>
+
+        <!-- Feature cards -->
+        <div class="mt-16 grid gap-5 sm:grid-cols-3">
+          <div
+            class="bg-white rounded-2xl border border-coffee-100 shadow-sm p-6"
+          >
+            <div class="text-coffee-600 text-2xl">🔐</div>
+            <h3 class="mt-3 font-bold">Secure sign-in</h3>
+            <p class="mt-1 text-sm text-coffee-500">
+              Save and autofill your login in one tap.
+            </p>
+          </div>
+          <div
+            class="bg-white rounded-2xl border border-coffee-100 shadow-sm p-6"
+          >
+            <div class="text-coffee-600 text-2xl">🚚</div>
+            <h3 class="mt-3 font-bold">Saved addresses</h3>
+            <p class="mt-1 text-sm text-coffee-500">
+              Ship to your door without retyping a thing.
+            </p>
+          </div>
+          <div
+            class="bg-white rounded-2xl border border-coffee-100 shadow-sm p-6"
+          >
+            <div class="text-coffee-600 text-2xl">💳</div>
+            <h3 class="mt-3 font-bold">Fast checkout</h3>
+            <p class="mt-1 text-sm text-coffee-500">
+              Autofill your card and reorder in seconds.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="text-center text-coffee-400 text-sm py-6">
+      © 2026 Heartstrong Coffee · Demo environment
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
